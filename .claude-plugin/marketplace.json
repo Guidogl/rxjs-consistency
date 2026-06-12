@@ -1,0 +1,22 @@
+{
+  "name": "rxjs-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review RxJS 7 code \u2014 pipeable operators, firstValueFrom over toPromise, the right flattening operator, leak-free subscription teardown.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rxjs-consistency",
+      "description": "Write and review RxJS 7 code \u2014 pipeable operators, firstValueFrom over toPromise, the right flattening operator, leak-free subscription teardown.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
